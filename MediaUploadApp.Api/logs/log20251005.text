@@ -1,0 +1,8 @@
+2025-10-05 15:57:19.220 +01:00 [INF] Now listening on: http://localhost:5180
+2025-10-05 15:57:19.314 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-05 15:57:19.318 +01:00 [INF] Hosting environment: Development
+2025-10-05 15:57:19.322 +01:00 [INF] Content root path: C:\Users\Iyanu\ApiProject\MediaUploadApi\MediaUploadApp.Api
+2025-10-05 15:58:04.439 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/swagger/index.html - null null
+2025-10-05 15:58:05.176 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/swagger/index.html - 200 null text/html;charset=utf-8 744.5887ms
+2025-10-05 15:58:05.649 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - null null
+2025-10-05 15:58:06.029 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 379.8902ms

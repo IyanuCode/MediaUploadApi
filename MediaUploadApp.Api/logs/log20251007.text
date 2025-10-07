@@ -1,0 +1,25 @@
+2025-10-07 06:02:51.623 +01:00 [INF] Application is shutting down...
+2025-10-07 06:03:38.631 +01:00 [INF] Now listening on: http://localhost:5180
+2025-10-07 06:03:38.828 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 06:03:38.837 +01:00 [INF] Hosting environment: Development
+2025-10-07 06:03:38.845 +01:00 [INF] Content root path: C:\Users\Iyanu\ApiProject\MediaUploadApi\MediaUploadApp.Api
+2025-10-07 06:04:07.376 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/swagger/index.html - null null
+2025-10-07 06:04:08.495 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/swagger/index.html - 200 null text/html;charset=utf-8 1125.3601ms
+2025-10-07 06:04:10.092 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - null null
+2025-10-07 06:04:10.728 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 635.8402ms
+2025-10-07 06:04:23.256 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/api/v1/media - null null
+2025-10-07 06:04:23.363 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-10-07 06:04:23.391 +01:00 [INF] No cached response available for this request.
+2025-10-07 06:04:24.248 +01:00 [INF] Executing endpoint 'MediaUploadApp.Api.Controllers.MediaUploadAppController.GetAllMediaFiles (MediaUploadApp.Api)'
+2025-10-07 06:04:26.671 +01:00 [INF] Route matched with {action = "GetAllMediaFiles", controller = "MediaUploadApp"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllMediaFiles() on controller MediaUploadApp.Api.Controllers.MediaUploadAppController (MediaUploadApp.Api).
+2025-10-07 06:04:38.149 +01:00 [INF] Executed DbCommand (1,003ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT m."Id", m."FileName", m."FileSize", m."FileType", m."OptimizedPath", m."OriginalPath", m."UploadedAt"
+FROM "MediaFiles" AS m
+2025-10-07 06:04:38.413 +01:00 [INF] Executing OkObjectResult, writing value of type 'MediaUploadApp.Services.Helper.ServiceMessageResponse`1[[System.Collections.Generic.IEnumerable`1[[MediaUploadApp.Data.Models.MediaFile, MediaUploadApp.Data, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 06:04:39.324 +01:00 [INF] Executed action MediaUploadApp.Api.Controllers.MediaUploadAppController.GetAllMediaFiles (MediaUploadApp.Api) in 12610.5979ms
+2025-10-07 06:04:39.333 +01:00 [INF] Executed endpoint 'MediaUploadApp.Api.Controllers.MediaUploadAppController.GetAllMediaFiles (MediaUploadApp.Api)'
+2025-10-07 06:04:39.341 +01:00 [INF] The response has been cached.
+2025-10-07 06:04:39.385 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/api/v1/media - 200 null application/json; charset=utf-8 16128.8635ms
+2025-10-07 06:05:30.325 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - null null
+2025-10-07 06:05:30.349 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5180/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.5334ms
+2025-10-07 06:47:09.939 +01:00 [INF] Application is shutting down...
