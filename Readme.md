@@ -71,7 +71,7 @@ MediaUploadApp/
 │   └── Mappings/
 │       └── AutoMapperProfile.cs
 │
-└── README.md                        # You are here 🙂
+└── README.md                        
 ```
 
 ---
